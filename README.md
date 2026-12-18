@@ -8,8 +8,8 @@
 **Plataforma inteligente de procesamiento de video**  
 Convierte videos horizontales a formato vertical 9:16 con detección de rostros, reencuadre inteligente y múltiples modos de procesamiento para TikTok, Instagram Reels y YouTube Shorts.
 
-[![Frontend](https://img.shields.io/badge/Frontend-cambers.lat-black?style=for-the-badge&logo=vercel)](https://elevideo.cambers.lat)
-[![Backend](https://img.shields.io/badge/Backend%20API-cambers.lat-46E3B7?style=for-the-badge&logo=springboot)](https://api.elevideo.cambers.lat/swagger-ui/index.html)
+[![Frontend](https://img.shields.io/badge/Frontend-cambers.cv-black?style=for-the-badge&logo=vercel)](https://elevideo.cambers.cv)
+[![Backend](https://img.shields.io/badge/Backend%20API-cambers.cv-46E3B7?style=for-the-badge&logo=springboot)](https://api.elevideo.cambers.cv/swagger-ui/index.html)
 [![Java](https://img.shields.io/badge/Java-17-ED8B00?style=for-the-badge&logo=openjdk)](https://openjdk.org/)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5.11-6DB33F?style=for-the-badge&logo=springboot)](https://spring.io/projects/spring-boot)
 [![React](https://img.shields.io/badge/React-JS-61DAFB?style=for-the-badge&logo=react)](https://react.dev/)
@@ -63,13 +63,13 @@ Elevideo está compuesto por tres servicios independientes que se comunican entr
                             ▼
 ┌─────────────────────────────────────────────────────────┐
 │              Frontend  (React + Tailwind CSS)           │
-│                  elevideo.cambers.lat                   │
+│                  elevideo.cambers.cv                    │
 └───────────────────────────┬─────────────────────────────┘
                             │ REST API + JWT
                             ▼
 ┌─────────────────────────────────────────────────────────┐
 │           Backend Spring Boot  (Monolito Modular)       │
-│                api.elevideo.cambers.lat                 │
+│                api.elevideo.cambers.cv                  │
 │                                                         │
 │   auth │ user │ project │ video │ processing │ notif.   │
 └──────────────┬───────────────────────┬──────────────────┘
@@ -98,8 +98,8 @@ Elevideo está compuesto por tres servicios independientes que se comunican entr
 
 | Servicio | URL | Estado |
 |---|---|---|
-| 🎨 Frontend | [elevideo.cambers.lat](https://elevideo.cambers.lat) | ✅ Desplegado |
-| ⚙️ Backend API (Swagger) | [api.elevideo.cambers.lat/swagger-ui/index.html](https://api.elevideo.cambers.lat/swagger-ui/index.html) | ✅ Desplegado |
+| 🎨 Frontend | [elevideo.cambers.cv](https://elevideo.cambers.cv) | ✅ Desplegado |
+| ⚙️ Backend API (Swagger) | [api.elevideo.cambers.cv/swagger-ui/index.html](https://api.elevideo.cambers.cv/swagger-ui/index.html) | ✅ Desplegado |
 | 🐍 Microservicio Python | — | ⚠️ Solo local |
 
 > **¿Por qué el microservicio Python no está desplegado?**  
